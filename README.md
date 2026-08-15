@@ -21,9 +21,13 @@ I like fixing things upstream rather than working around them locally.
 - **[symfony-horizon](https://github.com/saifulferoz/symfony-horizon)** — a dashboard for Symfony Messenger
 - **[large-excel-export](https://github.com/saifulferoz/large-excel-export)** — generating big Excel files without running out of memory
 
-I'm also a regular contributor to the [xiidea](https://github.com/xiidea) Symfony
-bundles (EasyAuditBundle, EasyConfigBundle, easy-excel), mostly keeping them
-current with new Symfony and PHP releases.
+I'm a regular contributor to the [xiidea](https://github.com/xiidea) Symfony
+bundles — 20+ merged pull requests across
+[EasyAuditBundle](https://github.com/xiidea/EasyAuditBundle),
+[EasyConfigBundle](https://github.com/xiidea/EasyConfigBundle) and
+[easy-excel](https://github.com/xiidea/easy-excel): keeping them current through
+Symfony 6, 7 and 8, migrating Doctrine annotations to PHP attributes, and
+expanding test coverage.
 
 ### Currently
 
