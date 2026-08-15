@@ -12,6 +12,7 @@ I like fixing things upstream rather than working around them locally.
 - **[symfony/symfony-docs](https://github.com/symfony/symfony-docs)** — documented filtering failed Messenger messages by class and failure time
 - **[PHPOffice/PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet)** — Excel sparkline support, pivot table reading
 - **[googleapis/google-api-php-client](https://github.com/googleapis/google-api-php-client)** — PHP 8.4 nullable parameter deprecations
+- **[Easy Coding Standard](https://github.com/ecsphp/ecs)** (symplify) — PHP 8.4 nullable parameter deprecations
 
 ### Things I maintain
 
